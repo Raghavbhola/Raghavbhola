@@ -1,58 +1,109 @@
 <div align="center">
 
-# Raghav Bhola
+<!-- Animated Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=175&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Raghav%20Bhola&fontSize=36&fontColor=ffffff&animation=twinkling&desc=Python%20%26%20Django%20Developer%20%7C%20AI%20%26%20Agentic%20AI%20Enthusiast&descAlignY=63&descSize=16" width="100%" alt="Raghav Bhola Header Banner" />
 
-**Computer Science Student • Python & Django Developer • AI & Agentic AI Builder**
+<!-- Animated Typing SVG -->
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Scalable+Backend+Apps+with+Python+%26+Django;Exploring+Generative+AI+%26+Agentic+AI+Workflows;CS+Student+%7C+Open+Source+Learner+%7C+Problem+Solver" alt="Typing Animation" />
+</p>
 
-Focused on building reliable backend systems, practical Python tools, and AI-powered workflows.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghav-bhola-99718b388)
-[![Email](https://img.shields.io/badge/Email-raghavbhola211%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:raghavbhola211@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/P47sRC2XF5/)
-[![GitHub](https://img.shields.io/badge/GitHub-Raghavbhola-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Raghavbhola)
+<!-- Quick Badges -->
+<p>
+  <a href="https://www.linkedin.com/in/raghav-bhola-99718b388">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/P47sRC2XF5/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://github.com/Raghavbhola">
+    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:raghavbhola211@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-### About
+## ✨ About Me
 
-- 🎓 **Computer Science Student** with a strong focus on software engineering fundamentals and clean code.
-- ⚙️ **Backend Development:** Building RESTful APIs, relational database models, and scalable web applications using **Python** and **Django**.
-- 🤖 **AI & Agentic Workflows:** Exploring LLM integrations, tool-calling agents, and practical automation pipelines.
-- 🌍 **Open to Opportunities:** Software Engineering / Backend / AI internships, entry-level roles, and freelance projects.
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Developer coding animation" />
+
+- 🎓 **Computer Science Student** passionate about software engineering, clean code, and real-world problem solving.
+- 🐍 **Python & Django Developer:** Building structured backend systems, APIs, and database-driven web applications.
+- 🤖 **AI & Agentic AI Builder:** Exploring LLM pipelines, tool-calling agents, and smart automation workflows.
+- 🚀 **Open To:** Backend / Python / AI internships, entry-level software roles, and freelance projects.
+
+<br clear="right"/>
 
 ---
 
-### Tech Stack
+## 🛠️ Tech Stack
 
-| Area | Technologies |
+<div align="center">
+
+| Category | Stack |
 | :--- | :--- |
-| **Languages** | Python, Java, C++, JavaScript, SQL |
-| **Backend & Web** | Django, REST APIs, HTML5, CSS3 |
-| **Databases** | PostgreSQL, MySQL, SQLite |
-| **AI & Automation** | Generative AI, Agentic AI Workflows, Prompt & Tool Integration |
-| **Cloud & DevOps** | AWS, Docker, Linux, Git, GitHub |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,java,cpp,javascript&perline=4" alt="Languages" /> |
+| **Backend & Web** | <img src="https://skillicons.dev/icons?i=django,html,css&perline=3" alt="Backend and Web" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgresql,mysql,sqlite&perline=3" alt="Databases" /> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws,docker,linux&perline=3" alt="Cloud and DevOps" /> |
+| **Tools & Workflow** | <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Tools" /> |
 
----
-
-### Current Focus
-
-- **Backend Engineering:** Designing production-ready Django applications with authentication, clean architecture, and database optimization.
-- **AI Engineering:** Building end-to-end AI utilities and agentic workflows that solve real user problems.
-- **Problem Solving & Open Source:** Practicing DSA on LeetCode and contributing clean, well-documented code on GitHub.
-
----
-
-### GitHub Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Raghavbhola&show_icons=true&hide_border=true&theme=default&count_private=true" alt="Raghav Bhola GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Raghavbhola&layout=compact&hide_border=true&theme=default" alt="Top Languages" />
 </div>
 
 ---
 
+## 🎯 What I'm Focusing On
+
+- ⚙️ **Django & Backend Architecture:** Auth flows, clean REST APIs, relational schemas, and performance basics.
+- 🧠 **Agentic AI & Automation:** Combining Python tools, APIs, and LLMs to build practical multi-step workflows.
+- 💻 **DSA & Consistency:** Regular problem-solving on LeetCode and shipping clean repositories on GitHub.
+
+---
+
+## 📊 GitHub Stats & Activity
+
 <div align="center">
-  <sub>📫 Reach out directly at <a href="mailto:raghavbhola211@gmail.com">raghavbhola211@gmail.com</a></sub>
+
+<p>
+  <img height="175" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Raghavbhola&show_icons=true&hide_border=true&theme=tokyonight&border_radius=12" alt="GitHub Stats" />
+  <img height="175" src="https://streak-stats.demolab.com/?user=Raghavbhola&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
+</p>
+
+<p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Raghavbhola&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+</p>
+
+</div>
+
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/raghav-bhola-99718b388">
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+</a>
+<a href="mailto:raghavbhola211@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
+</a>
+<a href="https://github.com/Raghavbhola">
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+</a>
+<a href="https://leetcode.com/u/P47sRC2XF5/">
+  <img src="https://skillicons.dev/icons?i=leetcode" alt="LeetCode" />
+</a>
+
+<br/>
+
+<sub>Direct Email: <a href="mailto:raghavbhola211@gmail.com"><b>raghavbhola211@gmail.com</b></a></sub>
+
+<!-- Animated Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave" />
+
 </div>
