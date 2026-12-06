@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,40:312e81,100:06b6d4&height=210&section=header&text=Raghav%20Bhola&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=18" width="100%" alt="Raghav Bhola"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=Python+%26+Django+Developer;Exploring+Generative+%26+Agentic+AI;Passionate+About+Backend+Development;Learn.+Build.+Improve.+Repeat." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=Python+%26+Django+Developer;Exploring+Generative+%26+Agentic+AI;Python Developer;Building with Django;Exploring AI;Always Learning and Growing." alt="Typing animation"/>
 
 <br/><br/>
 
@@ -102,7 +102,7 @@ I'm **Raghav Bhola**, a Computer Science student passionate about software devel
 
 <br/><br/>
 
-### ✨ Thanks for visiting my profile!
+<h1 align="center">✨ Thanks for visiting my profile!</h1>
 
 *Building today. Improving tomorrow.*
 
